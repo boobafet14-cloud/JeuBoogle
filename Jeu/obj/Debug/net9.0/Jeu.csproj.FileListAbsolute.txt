@@ -1,0 +1,14 @@
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.AssemblyInfoInputs.cache
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.AssemblyInfo.cs
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.csproj.CoreCompileInputs.cache
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\bin\Debug\net9.0\Jeu.exe
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\bin\Debug\net9.0\Jeu.deps.json
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\bin\Debug\net9.0\Jeu.runtimeconfig.json
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\bin\Debug\net9.0\Jeu.dll
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\bin\Debug\net9.0\Jeu.pdb
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.dll
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\refint\Jeu.dll
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.pdb
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\Jeu.genruntimeconfig.cache
+C:\Users\Utilisateur\Downloads\Boogle\Jeu\obj\Debug\net9.0\ref\Jeu.dll
