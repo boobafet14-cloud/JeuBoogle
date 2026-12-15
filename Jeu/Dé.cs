@@ -10,18 +10,82 @@ namespace Jeu
 {
     internal class De
     {
-        string faces;
+        private string[] faces;
+        private string faceVisible;
 
-        public De()
+        public De(string[] faces, string faceVisible)
         {
+            this.faces = new string[6];
+            if (faces != null && faces.Length == 6)
+            {
+                bool valide = true;
+                for (int i = 0; i < 6; i++)
+                {
+                    if (faces[i] == null || faces[i] == "" || faces[i] == " ")
+                    {
+                        valide = false;
+                    }
+                }
+                if (valide)
+                {
+                    for (int i = 0; i < 6; i++)
+                    {
+                        this.faces[i] = faces[i].Trim().ToUpper();
+                    }
+                }
+                else
+                {
+                    for (int i = 0; i < 6; i++)
+                    {
+                        this.faces[i] = "A";
+                    }
+                }
+            }
+            else
+            {
+                for (int i = 0; i < 6; i++)
+                {
+                    this.faces[i] = "A";
+                }
+            }
+            if (faceVisible != null && faceVisible != "" && faceVisible != " ")
+            {
+                this.faceVisible = faceVisible.Trim().ToUpper();
+            }
+            else
+            {
+                this.faceVisible = this.faces[0];
+            }
         }
+        public string[] Faces
+        {
+            get { return faces; }
+            set { faces = value; }
+        }
+        public string FaceVisible
+        {
+            get { return faceVisible; }
+            set { faceVisible = value; }
+        }
+         
         public void Lance(Random r)
         {
-
+            if (r != null)
+            {
+                int index = r.Next(6);
+                faceVisible = faces[index];
+            }
         }
         public string toString()
         {
-            return null;
+            string lesFaces = "";
+            for (int i = 0; i < faces.Length; i++)
+            {
+                lesFaces = lesFaces + " " + faces[i];
+            }
+
+            return "Les faces du dé sont : " + lesFaces + " Et la face visible actuelle est : " + faceVisible;
         }
+
     }
 }
