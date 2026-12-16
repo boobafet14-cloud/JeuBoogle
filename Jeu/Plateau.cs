@@ -16,6 +16,25 @@ namespace Jeu
         {
             this.taille=taille;
             this.grille=grille;
+            string[][] facesDes = new string[][]
+            {
+                new string[] { "E", "T", "U", "K", "N", "O" },
+                new string[] { "E", "V", "G", "T", "I", "N" },
+                new string[] { "D", "E", "C", "A", "M", "P" },
+                new string[] { "I", "E", "L", "R", "U", "W" },
+                new string[] { "E", "H", "I", "F", "S", "E" },
+                new string[] { "R", "E", "C", "A", "L", "S" },
+                new string[] { "E", "N", "T", "D", "O", "S" },
+                new string[] { "O", "F", "X", "R", "I", "A" },
+                new string[] { "N", "A", "V", "E", "D", "Z" },
+                new string[] { "E", "I", "O", "A", "T", "A" },
+                new string[] { "G", "L", "E", "N", "Y", "U" },
+                new string[] { "B", "M", "A", "Q", "J", "O" },
+                new string[] { "T", "L", "I", "B", "R", "A" },
+                new string[] { "S", "P", "U", "L", "T", "E" },
+                new string[] { "A", "I", "M", "S", "O", "R" },
+                new string[] { "E", "N", "H", "R", "I", "S" }
+            };
         }
         /*
         public void LancerLesDés()
