@@ -17,17 +17,19 @@ namespace Jeu
             this.taille=taille;
             this.grille=grille;
         }
-
-        public void LancerLesDés(Random r)
+        /*
+        public void LancerLesDés()
         {
+            Random r=new Random();
+            De d = new De();
             for(int i=0; i<taille; i++)
             {
                 for(int j=0; j<taille; j++)
                 {
-                    grille[i,j]=Lancer(r);
+                    grille[i,j]=d.Lancer(r);
                 }
             }
-        }
+        }*/
         /// Parcourt la grille ligne par ligne pour récupérer les faces visibles des dés et renvoie l'affichage complet du plateau.
         public string toString()
         {
@@ -45,7 +47,8 @@ namespace Jeu
         /// Vérifie que le mot est valide et dans le dictionnaire, puis teste chaque case du plateau comme point de départ pour le former.
         public bool Test_Plateau(string mot)
         {
-            if (string.IsNullOrEmpty(mot) || mot.Length < 2 || !this.dico.RechDichoRecursif(mot.ToUpper()))
+            Dictionnaire dico = new Dictionnaire();
+            if (string.IsNullOrEmpty(mot) || mot.Length < 2 || !dico.RechDichoRecursif(mot.ToUpper()))
             {
                 return false;
             }

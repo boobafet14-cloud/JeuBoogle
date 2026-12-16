@@ -12,7 +12,6 @@ namespace Jeu
     {
         private string[] faces;
         private string faceVisible;
-
         public De(string[] faces, string faceVisible)
         {
             this.faces = new string[6];

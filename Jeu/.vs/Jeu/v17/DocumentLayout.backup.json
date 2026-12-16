@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\jeu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|solutionrelative:jeu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\plateau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|solutionrelative:plateau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\joueur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|solutionrelative:joueur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\dictionnaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|solutionrelative:dictionnaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\jeu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|solutionrelative:jeu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\joueur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|solutionrelative:joueur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{17114DB9-4CD7-4C0E-A8AA-A041E414A532}|Jeu.csproj|c:\\users\\utilisateur\\jeuboogle\\jeu\\d\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,43 +30,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Plateau.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Plateau.cs",
               "RelativeDocumentMoniker": "Plateau.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Plateau.cs",
               "RelativeToolTip": "Plateau.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwB8AAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:38:48.608Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Jeu.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Jeu.cs",
               "RelativeDocumentMoniker": "Jeu.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Jeu.cs",
               "RelativeToolTip": "Jeu.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAqwCQAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCkAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T17:52:08.875Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Joueur.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Joueur.cs",
               "RelativeDocumentMoniker": "Joueur.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Joueur.cs",
               "RelativeToolTip": "Joueur.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwFkAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T17:54:45.166Z",
               "EditorCaption": ""
@@ -79,20 +79,20 @@
               "RelativeDocumentMoniker": "D\u00E9.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\D\u00E9.cs",
               "RelativeToolTip": "D\u00E9.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T17:54:44.962Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Dictionnaire.cs",
               "DocumentMoniker": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Dictionnaire.cs",
               "RelativeDocumentMoniker": "Dictionnaire.cs",
               "ToolTip": "C:\\Users\\Utilisateur\\JeuBoogle\\Jeu\\Dictionnaire.cs",
               "RelativeToolTip": "Dictionnaire.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAgwA0AAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAADgvxgAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T17:43:30.767Z",
               "EditorCaption": ""
