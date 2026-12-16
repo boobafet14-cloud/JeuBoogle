@@ -12,10 +12,21 @@ namespace Jeu
     {
         private int taille;
         private De[,] grille;
-        public Plateau(int taille=4, De[,] grille)
+        public Plateau(int taille, De[,] grille)
         {
             this.taille=taille;
             this.grille=grille;
+        }
+
+        public void LancerLesDés(Random r)
+        {
+            for(int i=0; i<taille; i++)
+            {
+                for(int j=0; j<taille; j++)
+                {
+                    grille[i,j]=Lancer(r);
+                }
+            }
         }
         /// Parcourt la grille ligne par ligne pour récupérer les faces visibles des dés et renvoie l'affichage complet du plateau.
         public string toString()
