@@ -17,6 +17,7 @@ namespace Jeu
             this.taille=taille;
             this.grille=grille;
         }
+        /// Parcourt la grille ligne par ligne pour récupérer les faces visibles des dés et renvoie l'affichage complet du plateau.
         public string toString()
         {
             string affichage="";
@@ -30,6 +31,7 @@ namespace Jeu
             }
             return affichage;
         }
+        /// Vérifie que le mot est valide et dans le dictionnaire, puis teste chaque case du plateau comme point de départ pour le former.
         public bool Test_Plateau(string mot)
         {
             if (string.IsNullOrEmpty(mot) || mot.Length < 2 || !this.dico.RechDichoRecursif(mot.ToUpper()))
@@ -38,7 +40,7 @@ namespace Jeu
             }
             string m = mot.ToUpper();
             bool[,] vu = new bool[this.taille, this.taille];
-
+            /// Vérifie de manière récursive si la case correspond à la lettre attendue, la marque comme vu et explore les autres cases voisines.
             bool Suite(int idx, int lig, int col)
             {
                 if (lig < 0 || lig >= this.taille || col < 0 || col >= this.taille) 
@@ -53,8 +55,9 @@ namespace Jeu
                 {
                     return true;
                 }
-
                 vu[lig, col] = true;
+                
+                /// Teste les huit cases voisines pour la lettre suivante, et libère la case si aucune piste ne marche.
                 for (int i = -1; i <= 1; i++)
                 {
                     for (int j = -1; j <= 1; j++)
@@ -68,7 +71,7 @@ namespace Jeu
                 vu[lig, col] = false;
                 return false;
             }
-
+            /// Parcourt chaque case de la grille comme point de départ possible pour former le mot.
             for (int i = 0; i < this.taille; i++)
             {
                 for (int j = 0; j < this.taille; j++)
