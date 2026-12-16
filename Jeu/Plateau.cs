@@ -12,7 +12,7 @@ namespace Jeu
     {
         private int taille;
         private De[,] grille;
-        public Plateau(int taille=4, int De[,] grille)
+        public Plateau(int taille=4, De[,] grille)
         {
             this.taille=taille;
             this.grille=grille;
@@ -24,7 +24,7 @@ namespace Jeu
             {
                 for(int j = 0; j < this.taille; j++)
                 {
-                    affichage+=this.plateau[i,j]+" ";
+                    affichage+=this.grille[i,j]+" ";
                 }
                 affichage += "\n";
             }
