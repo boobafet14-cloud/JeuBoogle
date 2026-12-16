@@ -70,9 +70,16 @@ namespace Jeu
         {
             mot = mot.Trim();
             mot = mot.ToUpper();
-            this.Mots.Add(mot);
-            this.AddScore(mot);
-            this.Mots.Sort();
+            if(RechDichoRecursif(mot))
+            {
+                this.Mots.Add(mot);
+                this.AddScore(mot);
+                this.Mots.Sort();
+            }else
+            {
+                Console.WriteLine("erreur, ce mot n'exste pas dans la langue choisit");
+            }
+            
         }
         public string toString()
         {
