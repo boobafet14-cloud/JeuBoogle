@@ -14,7 +14,7 @@ namespace Jeu
         public void TourJoueur(Joueur j)
         {
             Console.WriteLine("C'est au tour de " + j.Nom + " de jouer\n\n");
-            //Plateau p = new Plateau(taille);
+            Plateau p = new Plateau(taille);
 
         }
         static void Main(string[] args)
@@ -35,6 +35,7 @@ namespace Jeu
                 listeJoueur[i] = new Joueur(j);
             }
             Console.WriteLine();
+            Dictionnaire dico = new Dictionnaire();
         }
     }
 }

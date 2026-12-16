@@ -70,7 +70,8 @@ namespace Jeu
         {
             mot = mot.Trim();
             mot = mot.ToUpper();
-            if(RechDichoRecursif(mot))
+            Dictionnaire d=new Dictionnaire();
+            if(d.RechDichoRecursif(mot))
             {
                 this.Mots.Add(mot);
                 this.AddScore(mot);
@@ -83,7 +84,11 @@ namespace Jeu
         }
         public string toString()
         {
-            string n = "Nom du joueur : " + this.Nom + "\nScore du joueur : " + this.Score;
+            string n = "Le score de " + this.Nom + " est de " + this.Score+" grâce aux mots cités suivants\n";
+            for (int i = 0; i < this.Mots.Count; i++)
+            {
+                n += mots[i]+" ";
+            }
             return n;
         }
     }
