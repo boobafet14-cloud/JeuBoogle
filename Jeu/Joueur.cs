@@ -35,7 +35,7 @@ namespace Jeu
             this.mots = new List<string>();
         }
 
-        public bool Contain(string mot)
+        public bool Contain(string mot)///test si le mot a déjà été entré par l'utilisateur
         {
             foreach (string item in this.Mots)
             {
@@ -44,7 +44,7 @@ namespace Jeu
             }
             return false;
         }
-        void AddScore(string mot)
+        void AddScore(string mot)///calcul puis ajoute le nouveau score du joueur
         {
             string[] lettres;
             lettres = File.ReadAllLines("C:/Users/Utilisateur/Downloads/Lettre.txt");
@@ -64,9 +64,10 @@ namespace Jeu
                     }
                 }
             }
+            n += mot.Length;
             this.Score += n;
         }
-        public void Add_Mot(string mot, Dictionnaire d)
+        public void Add_Mot(string mot, Dictionnaire d)///teste si le mot et valide puis l'ajoute et calcul le score
         {
             mot = mot.Trim();
             mot = mot.ToUpper();
@@ -82,7 +83,7 @@ namespace Jeu
             }
             
         }
-        public string toString()
+        public string toString()///décrit un jouer avec son nom, son score et la liste des mots entré
         {
             string n = "Le score de " + this.Nom + " est de " + this.Score+" grâce aux mots cités suivants\n";
             for (int i = 0; i < this.Mots.Count; i++)
