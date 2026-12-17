@@ -8,6 +8,7 @@ using System.IO;
 
 namespace Jeu
 {
+    /// Représente un dé à six faces utilisé sur le plateau.
     internal class De
     {
         private string[] faces=new string[6];
@@ -31,6 +32,8 @@ namespace Jeu
                 new string[] { "A", "I", "M", "S", "O", "R" },
                 new string[] { "E", "N", "H", "R", "I", "S" }
             };
+
+        /// Choisit au hasard un des modèles de dé et lance le dé pour définir sa face visible.
         public De()
         {
             Random r=new Random();
@@ -38,17 +41,19 @@ namespace Jeu
             this.faceVisible = null;
             Lance(r);
         }
+        /// Accès en lecture et écriture aux faces du dé.
         public string[] Faces
         {
             get { return faces; }
             set { faces = value; }
         }
+        /// Accès en lecture et écriture à la face visible du dé.
         public string FaceVisible
         {
             get { return faceVisible; }
             set { faceVisible = value; }
         }
-         
+        /// Tire au hasard une nouvelle face visible parmi les six faces du dé.
         public void Lance(Random r)
         {
             if (r != null)
@@ -57,6 +62,7 @@ namespace Jeu
                 this.faceVisible = this.faces[index];
             }
         }
+        /// Renvoie une chaine de caractères décrivant les faces du dé et la face visible.
         public string toString()
         {
             string lesFaces = "";
