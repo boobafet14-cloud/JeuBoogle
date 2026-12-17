@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 using System.Runtime;
 using System.IO;
 using System.Diagnostics.Tracing;
+using System.Runtime.CompilerServices;
 
 namespace Jeu
 {
@@ -22,19 +23,50 @@ namespace Jeu
             get { return taille; } 
             set { taille = value; }
         }
-        public void TourJoueur(Joueur j)
+        public static void TourJoueur(Joueur j, int taille, Dictionnaire dico)
         {
             Console.WriteLine("C'est au tour de " + j.Nom + " de jouer\n");
-            //Plateau p = new Plateau();
-
+            Plateau p = new Plateau(taille);
+            Console.WriteLine(p.toString());
+            string s;
+            Console.WriteLine("Saisir un nouveau mot trouvé");
+            s= Console.ReadLine();
+            if(p.Test_Plateau(s.ToUpper(), dico))
+            {
+                j.Add_Mot(s, dico);
+            }else
+            {
+                Console.WriteLine("mot non valide");
+            }
+            Console.WriteLine("Saisir un nouveau mot trouvé");
+            s = Console.ReadLine();
+            if (p.Test_Plateau(s, dico))
+            {
+                j.Add_Mot(s, dico);
+            }
+            else
+            {
+                Console.WriteLine("mot non valide");
+            }
+            Console.WriteLine("Saisir un nouveau mot trouvé");
+            s = Console.ReadLine();
+            if (p.Test_Plateau(s, dico))
+            {
+                j.Add_Mot(s, dico);
+            }
+            else
+            {
+                Console.WriteLine("mot non valide");
+            }
         }
         static void Main(string[] args)
         {
+
             Console.WriteLine("\tBoogle\t\r\n\r\n*********************\r\n");
             int n = 0;
             do
             {
-                Console.WriteLine("Entré le nombreux de joueur : ");
+                Console.WriteLine("Entrez le nombreux de joueur : ");
                 n=Convert.ToInt32(Console.ReadLine());
             }while(n < 2);
             Joueur[] listeJoueur=new Joueur[n];
@@ -46,7 +78,20 @@ namespace Jeu
                 listeJoueur[i] = new Joueur(j);
             }
             Console.WriteLine();
+
+            int taille = 0;
+            do
+            {
+                Console.WriteLine("Entrez la taille du plateau (4 ou plus) : ");
+                taille = Convert.ToInt32(Console.ReadLine());
+            } while (taille <4);
+            Console.WriteLine();
+
             Dictionnaire dico = new Dictionnaire();
+            for(int i=0; i< n*3;  i++)
+            {
+                TourJoueur(listeJoueur[i%n], taille, dico);
+            }
         }
     }
 }

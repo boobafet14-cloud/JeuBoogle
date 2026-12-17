@@ -66,19 +66,19 @@ namespace Jeu
             }
             this.Score += n;
         }
-        public void Add_Mot(string mot)
+        public void Add_Mot(string mot, Dictionnaire d)
         {
             mot = mot.Trim();
             mot = mot.ToUpper();
-            Dictionnaire d=new Dictionnaire();
-            if(d.RechDichoRecursif(mot))
+            if(d.RechDichoRecursif(mot) && !mots.Contains(mot))
             {
                 this.Mots.Add(mot);
                 this.AddScore(mot);
                 this.Mots.Sort();
+                Console.WriteLine(this.toString());
             }else
             {
-                Console.WriteLine("erreur, ce mot n'exste pas dans la langue choisit");
+                Console.WriteLine("erreur, ce mot n'existe pas dans la langue choisit ou a déjà été entré");
             }
             
         }

@@ -10,10 +10,33 @@ namespace Jeu
 {
     internal class De
     {
-        private string[] faces;
+        private string[] faces=new string[6];
         private string faceVisible;
-        public De(string[] faces, string faceVisible)
+        string[][] facesDes = new string[][]
+            {
+                new string[] { "E", "T", "U", "K", "N", "O" },
+                new string[] { "E", "V", "G", "T", "I", "N" },
+                new string[] { "D", "E", "C", "A", "M", "P" },
+                new string[] { "I", "E", "L", "R", "U", "W" },
+                new string[] { "E", "H", "I", "F", "S", "E" },
+                new string[] { "R", "E", "C", "A", "L", "S" },
+                new string[] { "E", "N", "T", "D", "O", "S" },
+                new string[] { "O", "F", "X", "R", "I", "A" },
+                new string[] { "N", "A", "V", "E", "D", "Z" },
+                new string[] { "E", "I", "O", "A", "T", "A" },
+                new string[] { "G", "L", "E", "N", "Y", "U" },
+                new string[] { "B", "M", "A", "Q", "J", "O" },
+                new string[] { "T", "L", "I", "B", "R", "A" },
+                new string[] { "S", "P", "U", "L", "T", "E" },
+                new string[] { "A", "I", "M", "S", "O", "R" },
+                new string[] { "E", "N", "H", "R", "I", "S" }
+            };
+        public De()
         {
+            Random r=new Random();
+            this.faces = facesDes[r.Next(15)];
+            this.faceVisible = faces[r.Next(5)];
+            /*
             this.faces = new string[6];
             if (faces != null && faces.Length == 6)
             {
@@ -47,6 +70,7 @@ namespace Jeu
                     this.faces[i] = "A";
                 }
             }
+            
             if (faceVisible != null && faceVisible != "" && faceVisible != " ")
             {
                 this.faceVisible = faceVisible.Trim().ToUpper();
@@ -54,7 +78,7 @@ namespace Jeu
             else
             {
                 this.faceVisible = this.faces[0];
-            }
+            }*/
         }
         public string[] Faces
         {
@@ -67,12 +91,13 @@ namespace Jeu
             set { faceVisible = value; }
         }
          
-        public void Lance(Random r)
+        public void Lance()
         {
+            Random r=new Random();
             if (r != null)
             {
                 int index = r.Next(6);
-                faceVisible = faces[index];
+                this.faceVisible = this.faces[index];
             }
         }
         public string toString()
