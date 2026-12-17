@@ -14,10 +14,11 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jeu")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69870a58b60aa50c7f2a114bbb3a3ae3dc082a58")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fcfc017c5efb86a80a92c05a8d1274011b8535d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jeu")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jeu")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
+[assembly: System.Runtime.CompilerServices.InternalsVisibleTo("Jeu.Tests")]
 
 // Généré par la classe MSBuild WriteCodeFragment.
 

@@ -25,19 +25,7 @@ namespace Jeu
             this.taille = taille;
             this.grille = _grille;
         }
-        /*
-        public De[,] LancerLesDés(int taille)
-        {
-            De[,] grille = new De[taille, taille];
-            for (int i=0; i<taille; i++)
-            {
-                for(int j=0; j<taille; j++)
-                {
-                    grille[i, j].Lance();
-                }
-            }
-            return grille;
-        }*/
+        
         /// Parcourt la grille ligne par ligne pour récupérer les faces visibles des dés et renvoie l'affichage complet du plateau.
         public string toString()
         {

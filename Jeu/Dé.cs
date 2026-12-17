@@ -35,50 +35,8 @@ namespace Jeu
         {
             Random r=new Random();
             this.faces = facesDes[r.Next(15)];
-            this.faceVisible = faces[r.Next(5)];
-            /*
-            this.faces = new string[6];
-            if (faces != null && faces.Length == 6)
-            {
-                bool valide = true;
-                for (int i = 0; i < 6; i++)
-                {
-                    if (faces[i] == null || faces[i] == "" || faces[i] == " ")
-                    {
-                        valide = false;
-                    }
-                }
-                if (valide)
-                {
-                    for (int i = 0; i < 6; i++)
-                    {
-                        this.faces[i] = faces[i].Trim().ToUpper();
-                    }
-                }
-                else
-                {
-                    for (int i = 0; i < 6; i++)
-                    {
-                        this.faces[i] = "A";
-                    }
-                }
-            }
-            else
-            {
-                for (int i = 0; i < 6; i++)
-                {
-                    this.faces[i] = "A";
-                }
-            }
-            
-            if (faceVisible != null && faceVisible != "" && faceVisible != " ")
-            {
-                this.faceVisible = faceVisible.Trim().ToUpper();
-            }
-            else
-            {
-                this.faceVisible = this.faces[0];
-            }*/
+            this.faceVisible = null;
+            Lance(r);
         }
         public string[] Faces
         {
@@ -91,9 +49,8 @@ namespace Jeu
             set { faceVisible = value; }
         }
          
-        public void Lance()
+        public void Lance(Random r)
         {
-            Random r=new Random();
             if (r != null)
             {
                 int index = r.Next(6);
