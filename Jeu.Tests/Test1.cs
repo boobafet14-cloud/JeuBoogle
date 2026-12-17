@@ -14,9 +14,10 @@ namespace Jeu.Tests
             De de = new De();
             de.Faces = new[] { "A", "B", "C", "D", "E", "F" };
 
+            Random r = new Random();
             for (int i = 0; i < 20; i++)
             {
-                de.Lance();
+                de.Lance(r);
                 Assert.IsTrue(de.Faces.Contains(de.FaceVisible));
             }
         }
